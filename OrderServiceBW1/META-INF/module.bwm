@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sca:composite xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:BW="http://xsd.tns.tibco.com/amf/models/sca/implementationtype/BW" xmlns:OrderService1="http://www.tibco.com/OrderService1/" xmlns:XMLSchema="http://www.w3.org/2001/XMLSchema" xmlns:axis2="http://xsd.tns.tibco.com/bw/models/binding/soap/axis2" xmlns:compositeext="http://schemas.tibco.com/amx/3.0/compositeext" xmlns:sca="http://www.osoa.org/xmlns/sca/1.0" xmlns:scact="http://xsd.tns.tibco.com/amf/models/sca/componentType" xmlns:scaext="http://xsd.tns.tibco.com/amf/models/sca/extensions" xmi:id="_E4f-QGVzEfGlUPDUT0GUzA" targetNamespace="http://tns.tibco.com/bw/composite/OrderServiceBW1" name="OrderServiceBW1" compositeext:version="1.0.0" compositeext:formatVersion="2">
+  <sca:service xmi:id="_PYhOIGV4EfGlUPDUT0GUzA" name="OrderService1" promote="ComponentOrderService1/OrderService1">
+    <sca:interface.wsdl xmi:id="_PYxFwGV4EfGlUPDUT0GUzA" interface="http://www.tibco.com/OrderService1/#wsdl.interface(OrderService1)" scaext:wsdlLocation="../Service%20Descriptors/OrderService1.wsdl"/>
+    <scaext:binding xsi:type="axis2:SOAPServiceBinding" xmi:id="_mo1BAGV6EfGlUPDUT0GUzA" name="SOAPServiceBinding" targetNamespace="http://www.tibco.com/b1c9b6724e364b508194613d11dcc460/SOAPServiceBinding" portTypeQName="OrderService1:OrderService1" transportBindingType="HTTP" attachmentStyle="SwA" modelVersion="1.2.0" portTypeWSDLLocation="platform:/resource/OrderServiceBW1/Service%20Descriptors/OrderService1.wsdl">
+      <bindingType xmi:id="_mpFfsGV6EfGlUPDUT0GUzA" style="DOCUMENT"/>
+      <inboundConfiguration xsi:type="axis2:HttpTransportConfiguration" xmi:id="_RPngYGV9EfGlUPDUT0GUzA" endpointURI="/SOAPServiceBinding/orderService1/" httpConnector="orderservicebw1.HTTPConnectorResource"/>
+      <operationConfiguration xmi:id="_mpFfsWV6EfGlUPDUT0GUzA" operationName="SubmitOrder1" action="SubmitOrder1" actionNeeded="true">
+        <bindingType xmi:id="_mpFfsmV6EfGlUPDUT0GUzA"/>
+        <messageConfiguration xmi:id="_mpFfs2V6EfGlUPDUT0GUzA" messageQName="OrderService1:SubmitOrder1Request" wsdlLocation="platform:/resource/OrderServiceBW1/Service%20Descriptors/OrderService1.wsdl">
+          <messagePartConfigurations xsi:type="axis2:BodyPartConfiguration" xmi:id="_mpFftGV6EfGlUPDUT0GUzA" partName="parameters" partElementName="OrderService1:SubmitOrder1"/>
+        </messageConfiguration>
+        <messageConfiguration xmi:id="_mpFftWV6EfGlUPDUT0GUzA" messageQName="OrderService1:SubmitOrder1Response" messageDirection="OUTPUT" wsdlLocation="platform:/resource/OrderServiceBW1/Service%20Descriptors/OrderService1.wsdl">
+          <messagePartConfigurations xsi:type="axis2:BodyPartConfiguration" xmi:id="_mpFftmV6EfGlUPDUT0GUzA" partName="parameters" partElementName="OrderService1:SubmitOrder1Response"/>
+        </messageConfiguration>
+        <messageConfiguration xmi:id="_mpFft2V6EfGlUPDUT0GUzA" messageQName="OrderService1:SubmitOrder1Fault" messageDirection="FAULT" action="fault" wsdlLocation="platform:/resource/OrderServiceBW1/Service%20Descriptors/OrderService1.wsdl">
+          <messagePartConfigurations xsi:type="axis2:BodyPartConfiguration" xmi:id="_mpFfuGV6EfGlUPDUT0GUzA" partName="parameters" partElementName="OrderService1:SubmitOrder1Fault"/>
+        </messageConfiguration>
+        <context xmi:id="_mpFfuWV6EfGlUPDUT0GUzA">
+          <inputMapping xmi:id="_mpFfumV6EfGlUPDUT0GUzA"/>
+          <outputMapping xmi:id="_mpFfu2V6EfGlUPDUT0GUzA" direction="OUTPUT"/>
+          <faultMappings xmi:id="_mpFfvGV6EfGlUPDUT0GUzA" direction="FAULT" faultName="fault"/>
+        </context>
+      </operationConfiguration>
+    </scaext:binding>
+    <scact:bindingAdjunct xmi:id="_mpFfvWV6EfGlUPDUT0GUzA" bindingName="SOAPServiceBinding"/>
+  </sca:service>
+  <sca:property xmi:id="_E_TJ0GVzEfGlUPDUT0GUzA" name="BW.DEPLOYMENTUNIT.TYPE" type="XMLSchema:string" scalable="true"/>
+  <sca:property xmi:id="_E_dh4GVzEfGlUPDUT0GUzA" name="BW.APPNODE.NAME" type="XMLSchema:string" scalable="true"/>
+  <sca:property xmi:id="_E_dh4WVzEfGlUPDUT0GUzA" name="BW.DEPLOYMENTUNIT.NAME" type="XMLSchema:string" scalable="true"/>
+  <sca:property xmi:id="_E_dh4mVzEfGlUPDUT0GUzA" name="BW.HOST.NAME" type="XMLSchema:string" scalable="true"/>
+  <sca:property xmi:id="_E_n58GVzEfGlUPDUT0GUzA" name="BW.DOMAIN.NAME" type="XMLSchema:string" scalable="true"/>
+  <sca:property xmi:id="_E_pvIGVzEfGlUPDUT0GUzA" name="BW.DEPLOYMENTUNIT.VERSION" type="XMLSchema:string" scalable="true"/>
+  <sca:property xmi:id="_E_pvIWVzEfGlUPDUT0GUzA" name="BW.APPSPACE.NAME" type="XMLSchema:string" scalable="true"/>
+  <sca:property xmi:id="_E_pvImVzEfGlUPDUT0GUzA" name="BW.MODULE.VERSION" type="XMLSchema:string" scalable="true"/>
+  <sca:property xmi:id="_E_xq8GVzEfGlUPDUT0GUzA" name="BW.MODULE.NAME" type="XMLSchema:string" scalable="true"/>
+  <sca:component xmi:id="_mVD_MGV0EfGlUPDUT0GUzA" name="ComponentOrderService1" compositeext:version="1.0.0.qualifier">
+    <scaext:implementation xsi:type="BW:BWComponentImplementation" xmi:id="_mVD_MWV0EfGlUPDUT0GUzA" processName="orderservicebw1.OrderService1"/>
+    <sca:service xmi:id="_PYbHgGV4EfGlUPDUT0GUzA" name="OrderService1">
+      <sca:interface.wsdl xmi:id="_PYfY8GV4EfGlUPDUT0GUzA" interface="http://www.tibco.com/OrderService1/#wsdl.interface(OrderService1)"/>
+    </sca:service>
+  </sca:component>
+</sca:composite>
